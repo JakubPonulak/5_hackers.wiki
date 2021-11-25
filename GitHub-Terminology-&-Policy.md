@@ -2,18 +2,19 @@ To understand how our repository works, and how you can contribute, "5 Hackers" 
 
 ## Terminology
 
-Pull Requests:
+Pull Requests: A process used to merge code from forks or branches onto the main branch of a project. Similar to normal pulls, but allow owners or admins to review and check the request before pulling it to the main branch of a project.
 
-Branches:
+Branches: Projects consist of a "main" branch, from which other branches can be made. These are separate from the main branch, and allow for code to be worked on and tested without affecting the main program / project, keeping it more stable. Branches are eventually merged into "main" after work is completed using a pull request.
 
-Forks:
+Forks: Similar to branches, but creates a new repository instead of making a small addition to the original project. Can also be merged with pull requests, but is generally used to start new projects using the basis of old ones. This is how we created this repository.
 
-Branch Creation:
+Branch Creation / Application: To create a branch, (...). Once you finish working on your branch, navigate to "Pull requests" in a GitHub repository, and select the branch you have been working on. Include a description of what you have added or modified, and click on "Create pull request". Now, the owner of the original repository needs to review and accept your request before it can be merged into their project.
 
-Applying Branches:
 
 ## Policy
 
 - No project / repository should have a ".idea" folder. The folder should be included in ".gitignore" along with other files that users don't want commited and pushed to a repository
 - Commits should regularly be made while coding, and should consist of changes only in relevant files. For example, someone working on their "About Me" page should commit significant changes/additions to that page, and should commit before making changes in other unrelated files. 
+- When pushing code to GitHub, make sure to include what you did in the description, as this not only helps with documentation but also helps us find mistakes or errors faster. Descriptions should include the names of the files that you edited, a description of what you added or what you changed, and any other important information, such as "requires a VPN" or "prone to crash with odd numbers"
+- When creating or modifying code, make sure to plan ahead on how you will push your work. If your changes are small and modify one or two files, you can simply commit and push once you're sure the project runs correctly. If you plan on creating a new program, or something else that requires a lot of time and testing, create a new branch on work on that instead. Once you finish, you can create a pull request for your work to be merged
 
