@@ -1,12 +1,12 @@
 To understand how our repository works, and how you can contribute, "5 Hackers" has created this page. Along with definitions and explanations for GitHub-related topics, this page includes guidelines and rules about using or contributing to our code.
 
-### How did we start this project?
+#### How did we start this project?
 
-### How did we manage commits and avoid problems?
+#### How did we manage commits and avoid problems?
 
-### Have we considered branching techniques with pull requests?  
+#### Have we considered branching techniques with pull requests?  
 
-### What actions will you  take this Trimester to get better at managing merge or commit  problems?
+#### What actions will you  take this Trimester to get better at managing merge or commit  problems?
 
 ## Terminology
 
