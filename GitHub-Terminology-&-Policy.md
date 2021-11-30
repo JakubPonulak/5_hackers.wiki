@@ -5,8 +5,9 @@ One of our team members rebased their project from last trimester, and pushed it
 #### How did we manage commits and avoid problems?
 Whenever small changes are made, we use normal commits and pushes, making sure that every commit is well explained, so that any small errors can quickly be identified and corrected by other members. When contributors work on something bigger, they create branches in our program to preserve its integrity while being able to create and test new code. Once they finish, they can make a pull request, which will be reviewed by other team members to make sure it works well and doesn't cause any problems.
 #### Have we considered branching techniques with pull requests?  
-
+While we haven't made any additions or modifications that would benefit from branching, we are aware that this is a viable option, and might use these functions in the future.
 #### What actions will you  take this Trimester to get better at managing merge or commit  problems?
+This trimester we will make sure to include more details in our commit descriptions. Commits should include an explanation of what additions / modifications were made, what files were edited, and possible problems or errors (e.g. "Doesn't work with prime numbers" or "Turns off after 5 minutes of no usage")
 
 ## Terminology
 
