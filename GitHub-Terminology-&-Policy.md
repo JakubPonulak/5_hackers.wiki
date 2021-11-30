@@ -1,7 +1,7 @@
 To understand how our repository works, and how you can contribute, "5 Hackers" has created this page. Along with definitions and explanations for GitHub-related topics, this page includes guidelines and rules about using or contributing to our code.
 
 #### How did we start this project?
-
+One of our team members rebased their project from last trimester, and pushed it to a new repository. The other members of the team cloned that repository and made the correct adjustments so that they can commit and push to it.
 #### How did we manage commits and avoid problems?
 
 #### Have we considered branching techniques with pull requests?  
