@@ -3,7 +3,7 @@ To understand how our repository works, and how you can contribute, "5 Hackers" 
 #### How did we start this project?
 One of our team members rebased their project from last trimester, and pushed it to a new repository. The other members of the team cloned that repository and made the correct adjustments so that they can commit and push to it.
 #### How did we manage commits and avoid problems?
-
+Whenever small changes are made, we use normal commits and pushes, making sure that every commit is well explained, so that any small errors can quickly be identified and corrected by other members. When contributors work on something bigger, they create branches in our program to preserve its integrity while being able to create and test new code. Once they finish, they can make a pull request, which will be reviewed by other team members to make sure it works well and doesn't cause any problems.
 #### Have we considered branching techniques with pull requests?  
 
 #### What actions will you  take this Trimester to get better at managing merge or commit  problems?
