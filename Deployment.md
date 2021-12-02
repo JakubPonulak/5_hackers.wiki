@@ -1,2 +1,13 @@
 ### What is Deployment?
-Deployment is the process in which we take our website content and publish it to the internet. In web development, deployment refers to pushing changes or updates from one deployment environment to another. In our case, once deployed, our website can be accessed from our local environment to the internet. 
+Deployment is the process in which we take our website content and publish it to the internet. In our case, once deployed, our website can be accessed from our local environment to the internet. In web development, deployment refers to pushing changes or updates from one deployment environment to another. Deployment is a vital part of web development as it helps our website reach larger audiences and connects us to the internet.
+
+### Equipment
+* Raspberry Pi: is a small sized computer that plugs into a computer monitor or TV, and uses a standard keyboard and mouse. The raspberry pi uses what is called a system on a chip, which integrates the CPU and GPU in a single integrated circuit, with the RAM, USB ports, and other components soldered onto the board.
+* Extra equipment we used: A computer monitor, keyboard, and mouse plugs into the raspberry pi in order to edit the terminal to deploy the website.
+
+### Simplified Deployment Process:
+1. Planning: Create an aim of when website should be deployed 
+2. Development: Work on local/developmental environment
+3. Testing: Examine all changes to make sure it is running smoothly
+4. Deployment: Launching website onto the internet 
+5. Monitering: Updating live project at the end of each week
