@@ -6,13 +6,13 @@ Deployment is the process in which we take our website content and publish it to
 * Extra equipment we used: A computer monitor, keyboard, and mouse plugs into the raspberry pi in order to edit the terminal to deploy the website.
 
 ### Simplified Deployment Procedure:
-1. Keeping track of all equipment: making sure to have Raspberry Pi with monitor, keyboard, and mouse
-2. Git setup:
-3.Flask, Python:
-4. Service File:
-5. Nginx setup:
-6. DNS routing and port forwarding:
-7. Certbot (certbot --nginx): 
+1. Keeping track of all equipment: Making sure to have all equipment (Raspberry Pi with monitor, keyboard and mouse).
+2. Git setup: Setting up environment to synchronize any changes
+3. Flask, Python: Setting up virtual environment (venv) and Pip packages to run  the Web Application on the deployment host. This process involves requirement.txt and resolving any dependencies for Web Application.
+4. Service File: Gunicorn testing and running the Web Server in WSGI standard.
+5. Nginx setup: Build a Reverse Proxy configuration setup directing HTTP(S) requests to Web Application.
+6. DNS routing and port forwarding: Creating a friendly domain name to route to the server hosting the Web Application proxy. 
+7. Certbot (certbot --nginx): This is certificate setup to enable your Web Application to be secure.
 
 ### Maintaining Deployed Website: 
 1. Planning: Create an aim of when website should be deployed 
