@@ -5,7 +5,16 @@ Deployment is the process in which we take our website content and publish it to
 * Raspberry Pi: is a small sized computer that plugs into a computer monitor or TV, and uses a standard keyboard and mouse. The raspberry pi uses what is called a system on a chip, which integrates the CPU and GPU in a single integrated circuit, with the RAM, USB ports, and other components soldered onto the board.
 * Extra equipment we used: A computer monitor, keyboard, and mouse plugs into the raspberry pi in order to edit the terminal to deploy the website.
 
-### Simplified Deployment Process:
+### Simplified Deployment Procedure:
+1. Keeping track of all equipment: making sure to have Raspberry Pi with monitor, keyboard, and mouse
+2. Git setup:
+3.Flask, Python:
+4. Service File:
+5. Nginx setup:
+6. DNS routing and port forwarding:
+7. Certbot (certbot --nginx): 
+
+### Maintaining Deployed Website: 
 1. Planning: Create an aim of when website should be deployed 
 2. Development: Work on local/developmental environment
 3. Testing: Examine all changes to make sure it is running smoothly
