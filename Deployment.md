@@ -1,1 +1,2 @@
-Hardware and Frequency
+### What is Deployment?
+Deployment is the process in which we take our website content and publish it to the internet. In web development, deployment refers to pushing changes or updates from one deployment environment to another. In our case, once deployed, our website can be accessed from our local environment to the internet. 
