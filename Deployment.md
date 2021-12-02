@@ -10,4 +10,7 @@ Deployment is the process in which we take our website content and publish it to
 2. Development: Work on local/developmental environment
 3. Testing: Examine all changes to make sure it is running smoothly
 4. Deployment: Launching website onto the internet 
-5. Monitering: Updating live project at the end of each week
+5. Monitoring: Updating live project to keep it up to date
+
+### Deployment Frequency
+Our project will be updated after the end of each week or after any major project changes. It is important so that we keep a consistent routine in order to keep up the latest version. In order to effectively do this, we need to test to make sure that all changes being implemented are running without problems and are debugged.
