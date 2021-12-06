@@ -8,7 +8,7 @@ Deployment is the process in which we take our website content and publish it to
 ### Simplified Deployment Procedure:
 1. Keeping track of all equipment: Making sure to have all equipment (Raspberry Pi with monitor, keyboard and mouse).
 2. Git setup: Setting up environment to synchronize any changes
-3. Flask, Python: Setting up virtual environment (venv) and Pip packages to run  the Web Application on the deployment host. This process involves requirement.txt and resolving any dependencies for Web Application.
+3. Flask, Python: Setting up virtual environment (venv) and Pip packages to run  the Web Application on the deployment host. This process involves requirement.txt and resolving any dependencies for Web Application. 
 4. Service File: Gunicorn testing and running the Web Server in WSGI standard.
 5. Nginx setup: Build a Reverse Proxy configuration setup directing HTTP(S) requests to Web Application.
 6. DNS routing and port forwarding: Creating a friendly domain name to route to the server hosting the Web Application proxy. 
@@ -22,4 +22,4 @@ Deployment is the process in which we take our website content and publish it to
 5. Monitoring: Updating live project to keep it up to date
 
 ### Deployment Frequency
-Our project will be updated after the end of each week or after any major project changes. It is important so that we keep a consistent routine in order to keep up the latest version. In order to effectively do this, we need to test to make sure that all changes being implemented are running without problems and are debugged.
+Our project will be updated after the end of each week or after any major project changes. It is important so that we keep a consistent routine in order to keep up the latest version. In order to effectively do this, we need to test to make sure that all changes being implemented are running without problems and are debugged. **In the case that the deployment manager is unavailable, clear instructions will be provided for the group in order to maintain the running website.**
