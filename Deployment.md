@@ -25,8 +25,8 @@ Deployment is the process in which we take our website content and publish it to
 Our project will be updated after the end of each week or after any major project changes by the deployment manager. **In the case that the deployment manager is unavailable, clear instructions will be provided for the group in order to maintain the running website.** It is important so that we keep a consistent routine in order to keep up the latest version. In order to effectively do this, we need to test to make sure that all changes being implemented are running without problems and are debugged. 
 
 ### Release Day Policy
-1) Freeze Coding, Make Final Commits Day Before At 6:00 PM
-2) Deploy Website After Coding Finishes 
-3) Update Ticket + Tangibles 
-4) Update ReadMe
-5) Create Review Ticket
+1) Freeze Coding, Make Final Commits Day Before Due Date At 6:00 PM
+2) Deploy Website After Coding Finishes By 7:00 PM
+3) Update Ticket + Tangibles By 8:00 PM
+4) Update ReadMe By 8:00 PM
+5) Create Review Ticket by 8:00 PM
