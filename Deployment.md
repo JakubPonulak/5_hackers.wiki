@@ -30,3 +30,6 @@ Our project will be updated after the end of each week or after any major projec
 3) Update Ticket + Tangibles By 8:00 PM
 4) Update ReadMe By 8:00 PM
 5) Create Review Ticket by 8:00 PM
+
+### Deployment Update Step By Step
+https://docs.google.com/document/d/1ctmWLSyl_gJyxCEDfMzCfH7QJ-kKH5ACPWW-yLuy8rk/edit?usp=sharing
