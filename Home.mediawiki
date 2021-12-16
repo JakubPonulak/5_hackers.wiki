@@ -1,3 +1,16 @@
 Welcome to our wiki!
 
-Progress report:
+Progress report (Week 3):
+
+- Backgrounds for About Me pages have been revamped and customized. Each About Me page has a unique background representing some part of the developer.
+
+- Scrum Board has been reorganized and sorted for clarity. Issues have been created for the week after break. The design plan is being fully completed soon.
+
+- Bootstrap layouts for the design manager were explored and completed.
+
+- Deployment manager fully accomplished and streamlined deploying the website. The website is running and is fully up-to-date as of the data, 16/12/21.
+
+- Highlighted commits, issues, and pull requests from each member of our team.
+
+
+
