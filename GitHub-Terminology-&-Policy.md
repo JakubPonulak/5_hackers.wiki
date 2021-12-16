@@ -24,7 +24,7 @@ This trimester we will make sure to include more details in our commit descripti
 
 **Forks**: Similar to branches, but creates a new repository instead of making a small addition to the original project. Can also be merged with pull requests, but is generally used to start new projects using the basis of old ones. This is how we created this repository.
 
-**Branch Creation / Application**: To create a branch, (...). Once you finish working on your branch, navigate to "Pull requests" in a GitHub repository, and select the branch you have been working on. Include a description of what you have added or modified, and click on "Create pull request". Now, the owner of the original repository needs to review and accept your request before it can be merged into their project.
+**Branch Creation / Application**: To create a branch, navigate to the Git dropdown in Intellij. Select "New branch", and give it a name that describes it well. Now you can work on this branch without affecting the main one. Once you finish working on your branch, commit and push like you normally would, then navigate to "Pull requests" in a GitHub repository, and select the branch you have been working on. Include a description of what you have added or modified, and click on "Create pull request". Now, the owner of the original repository needs to review and accept your request before it can be merged into their project. To switch back to the main branch, select "Branches" in the Git dropdown, click on main, and select "checkout".
 
 
 ## Policy
