@@ -25,7 +25,7 @@ Deployment is the process in which we take our website content and publish it to
 Our project will be updated after the end of each week or after any major project changes by the deployment manager. **In the case that the deployment manager is unavailable, clear instructions will be provided for the group in order to maintain the running website.** It is important so that we keep a consistent routine in order to keep up the latest version. In order to effectively do this, we need to test to make sure that all changes being implemented are running without problems and are debugged. 
 
 ### Release Day Policy
-1) Freeze Coding, Make Final Commits Day Before Due Date At 6:00 PM
+1) Freeze Coding, Make Final Commits Day Before Due Date At 6:00 PM (If extra time is necessary, communicate!)
 2) Deploy Website After Coding Finishes By 7:00 PM
 3) Update Ticket + Tangibles By 8:00 PM
 4) Update ReadMe By 8:00 PM
@@ -58,3 +58,32 @@ Open
 * 21 // so that systemd runs the new project again while booting up.
 * 22 reboot
 ***
+
+### What is Certbot?
+Certbot is is a free, open source software tool for automatically (using Let’s Encrypt certificates on manually-administrated websites) enabling HTTPS. Installing Certbot allows our website to be secure (http --> http**s**).
+
+### Certbot Steps?
+* 1 // SSH into the server
+* 2 // Install snapd
+* 3 // Ensure that your version of snapd is up to date
+* 4 $ sudo snap install core; sudo snap refresh core
+* 5 // Remove certbot-auto and any Certbot OS packages
+* 6 // Install Certbot
+* 7 $ sudo snap install --classic certbot
+* 8 // Prepare the Certbot command
+* 9 $ sudo ln -s /snap/bin/certbot /usr/bin/certbot
+* 10 // Get a certificate and have Certbot edit your nginx configuration 
+* 11 $ sudo certbot --nginx
+* 12 // Test automatic renewal
+* 13 $ sudo certbot renew --dry-run
+* 14 // The command to renew certbot is installed in one of the following locations:
+* > 15 /etc/crontab/
+* > 16 /etc/cron.*/*
+* > 17 systemctl list-timers
+* 18 // Confirm that Certbot worked
+* 19 https://5hackers.tk/
+
+
+
+
+
