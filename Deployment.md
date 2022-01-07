@@ -59,7 +59,7 @@ Our project will be updated after the end of each week or after any major projec
 ### What is Certbot?
 Certbot is is a free, open source software tool for automatically (using Let’s Encrypt certificates on manually-administrated websites) enabling HTTPS. Installing Certbot allows our website to be secure (http --> http**s**).
 
-### Certbot Steps?
+### Certbot Step by Step
 * 1 // SSH into the server
 * 2 // Install snapd
 * 3 // Ensure that your version of snapd is up to date
