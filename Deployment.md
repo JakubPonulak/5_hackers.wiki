@@ -57,7 +57,6 @@ Open
 * 20 // reboot or power down/up the board when you get a new project
 * 21 // so that systemd runs the new project again while booting up.
 * 22 reboot
-***
 
 ### What is Certbot?
 Certbot is is a free, open source software tool for automatically (using Let’s Encrypt certificates on manually-administrated websites) enabling HTTPS. Installing Certbot allows our website to be secure (http --> http**s**).
