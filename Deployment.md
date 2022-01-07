@@ -56,6 +56,11 @@ Our project will be updated after the end of each week or after any major projec
 * 21 // so that systemd runs the new project again while booting up.
 * 22 reboot
 
+### Subdomains and multiple APPs
+* Goto freenom.com and register your public IP Address to a Domain!
+* Port Forward your public IP address access to your Nginx/RPi server!
+
+
 ### What is Certbot?
 Certbot is is a free, open source software tool for automatically (using Let’s Encrypt certificates on manually-administrated websites) enabling HTTPS. Installing Certbot allows our website to be secure (http --> http**s**).
 
