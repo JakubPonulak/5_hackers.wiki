@@ -75,8 +75,8 @@ Certbot is is a free, open source software tool for automatically (using Let’s
 * 11 $ sudo certbot --nginx
 * 12 // Test automatic renewal
 * 13 $ sudo certbot renew --dry-run
-* 14 // The command to renew certbot is installed in one of the following locations:
-* > 15 systemctl list-timers
+* 14 // The command to renew certbot is installed
+* 15 systemctl list-timers
 * 16 // Confirm that Certbot worked
 * 17 https://5hackers.tk/
 
