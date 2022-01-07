@@ -32,8 +32,6 @@ Our project will be updated after the end of each week or after any major projec
 5) Create Review Ticket by 8:00 PM
 
 ### Deployment Update Step By Step
-Open
-*steps
 * 1 // update to the latest code without removing the project
 * 2 git fetch origin
 * 3 // If you want to run clone command instead of updating the project
