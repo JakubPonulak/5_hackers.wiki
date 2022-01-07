@@ -32,26 +32,28 @@ Our project will be updated after the end of each week or after any major projec
 5) Create Review Ticket by 8:00 PM
 
 ### Deployment Update Step By Step
-1 // update to the latest code without removing the project
-2 git fetch origin
-3 // If you want to run clone command instead of updating the project
-4 // remove existing project so that you can run below clone command
-5 rm -rf 5 hackers
-6 // Get the latest project code (project folder name: 5 hackers)
-7 git clone https://github.com/JakubPonulak/5 hackers
-8 // Go to your project folder
-9 cd 5 hackers or cd /home/ubuntu/5 hackers
-10 // Create your virtual environment called "5 hackers venv"
-11 // You don't need to do below steps (reboot is needed)
-12 // if there is no change in the project environment,
-13 virtualenv p /usr/bin/python3 5 hackers venv
-14 // Activate your virtual environment
-15 source 5 hackers venv/bin/activate
-16 // Install gunicorn
-17 pip install gunicorn
-18 // Install all modules based on your project requirments
-19 pip install
--r requirements. txt
-20 // reboot or power down/up the board when you get a new project
-21 // so that systemd runs the new project again while booting up.
-22 reboot
+Open
+*steps
+`1 // update to the latest code without removing the project`
+`2 git fetch origin`
+`3 // If you want to run clone command instead of updating the project`
+`4 // remove existing project so that you can run below clone command`
+`5 rm -rf 5 hackers`
+`6 // Get the latest project code (project folder name: 5 hackers)`
+`7 git clone https://github.com/JakubPonulak/5 hackers`
+`8 // Go to your project folder`
+`9 cd 5 hackers or cd /home/ubuntu/5 hackers`
+`10 // Create your virtual environment called "5 hackers venv"`
+`11 // You don't need to do below steps (reboot is needed)`
+`12 // if there is no change in the project environment,`
+`13 virtualenv p /usr/bin/python3 5 hackers venv`
+`14 // Activate your virtual environment`
+`15 source 5 hackers venv/bin/activate`
+`16 / Install gunicorn`
+`17 pip install gunicorn`
+`18 // Install all modules based on your project requirments`
+`19 pip install`
+`-r requirements. txt`
+`20 // reboot or power down/up the board when you get a new project`
+`21 // so that systemd runs the new project again while booting up.`
+`22 reboot`
