@@ -3,13 +3,12 @@
 | Binary / Hexadecimal | Binary: base 2 number system using 1 and 0, Hexadecimal: base 16 number system using 0-9 and A-F|
 | Bit | a single unit of information in a computer  |   |
 | Nibble / Byte | Nibble: 4 bits, Byte: 8 bits  |  |
+| Lossless/Lossy Compression | Lossless: data compression algorithm which allows data to be reconstructed from compressed data, Lossy: data compression algorithm where amounts of data are lost in an attempt to eliminate redundant info |   |
 | Metadata | data that provides info about other data |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| Computer Network | Computers that are connected together in order to share info and resources  |   |
+| Parallel/Distributed computing | Parallel Computing: processors executing tasks to obtain results as quickly as possible |   |
+| Protocol | A set of rules that controls the exchange of data between devices |   |
+| TCP/IP  | TCP:   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
