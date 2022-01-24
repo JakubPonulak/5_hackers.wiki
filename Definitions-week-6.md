@@ -8,7 +8,7 @@
 | Computer Network | Computers that are connected together in order to share info and resources  |   |
 | Parallel/Distributed computing | Parallel Computing: processors executing tasks to obtain results as quickly as possible |   |
 | Protocol | A set of rules that controls the exchange of data between devices |   |
-| TCP/IP  | TCP:   |   |
+| TCP/IP  | TCP: Transmission Control Protocol (checks for errors in transmission and puts IP packets into the sequence), IP: Internet Protocol (the main delivery system for info across the internet |  |
 |   |   |   |
 |   |   |   |
 |   |   |   |
