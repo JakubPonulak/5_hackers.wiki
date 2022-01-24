@@ -9,7 +9,7 @@
 | Parallel/Distributed computing | Parallel Computing: processors executing tasks to obtain results as quickly as possible |   |
 | Protocol | A set of rules that controls the exchange of data between devices |   |
 | TCP/IP  | TCP: Transmission Control Protocol (checks for errors in transmission and puts IP packets into the sequence), IP: Internet Protocol (the main delivery system for info across the internet |  |
-|   |   |   |
+| HTTP  | Hypertext Transfer Protocol (This is used to connect to web servers on internet or local network) |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
