@@ -1,6 +1,6 @@
 | WORD  | DEFINITION |EXAMPLE|
 | ------------- | ------------- | ------------- |
-| Binary / Hexadecimal | Binary: base 2 number system using 1 and 0, Hexadecimal: base 16 number system using 0-9 and A-F|
+| Binary / Hexadecimal | Binary: base 2 number system using 1 and 0, Hexadecimal: base 16 number system using 0-9 and A-F|[Link](https://5hackers.tk/hackathontt3)
 | Bit | a single unit of information in a computer  |   |
 | Nibble / Byte | Nibble: 4 bits, Byte: 8 bits  |  |
 | Lossless/Lossy Compression | Lossless: data compression algorithm which allows data to be reconstructed from compressed data, Lossy: data compression algorithm where amounts of data are lost in an attempt to eliminate redundant info |   |
