@@ -6,7 +6,7 @@
 > * Smallest unit of information that can only take 0's and 1's.
 # Nibble/Byte
 > * A Nibble is 4 bits
-> * A Byte us 8 buts
+> * A Byte us 8 bits
 # Lossless/Lossy Compression
 > * Lossless Compression: A type of data compression that allows the original data to be perfectly reconstructed from the compressed data.
 > * Lossy Compression: Irreversible compression is the class of data encoding 
