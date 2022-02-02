@@ -1,6 +1,6 @@
 # Binary/Hexadecimal
 > * [Binary Lab](https://5hackers.tk/lab4)
-> * Systems of representing numbers. Binary uses 0's and 1's while Hexadecimal uses 10's and 2's.
+> * Systems of representing numbers. Binary uses 0's and 1's while Hexadecimal uses 10's and 2's. 
 ![](https://res.cloudinary.com/endjin/image/upload/f_auto/q_80/assets/images/blog/2019/02/Binary3-1.png)
 # Bit
 > * [Binary Math with Conversions](https://5hackers.tk/hackathontt3)
