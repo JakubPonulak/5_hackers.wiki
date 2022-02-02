@@ -1,6 +1,7 @@
 # Binary/Hexadecimal
 > * [Binary Lab](https://5hackers.tk/lab4)
 > * Systems of representing numbers. Binary uses 0's and 1's while Hexadecimal uses 10's and 2's. Binary numerals are used to represent text, computer processor instructions, or any other data using a two-symbol system. Hexadecimal numerals are widely used by computer system designers and programmers because they provide a more human friendly representation of binary values that a computer understands.  
+
 ![](https://res.cloudinary.com/endjin/image/upload/f_auto/q_80/assets/images/blog/2019/02/Binary3-1.png)
 # Bit
 > * [Binary Math with Conversions](https://5hackers.tk/hackathontt3)
@@ -13,17 +14,21 @@
 # Lossless/Lossy Compression
 > * Lossless Compression: A type of data compression that allows the original data to be perfectly reconstructed from the compressed data. This is generally used for applications that cannot tolerate any difference between the original and reconstructed data such as text compression.
 > * Lossy Compression: Irreversible compression is the class of data encoding that cannot be perfectly reconstructed. Lossy compression is especially in applications such as streaming media and internet telephony such as multimedia data like audio, video, and images.
+
 ![](https://3.bp.blogspot.com/-fc5azWh3aZs/WDbmr5uIYaI/AAAAAAAABj4/KR-CdCQ56RQ15y4eDOhcxBDmUyioHCckQCLcB/s1600/lossy%2Band%2Blossless.png)
 # Metadata
 > * [RGB Lab](https://5hackers.tk/lab3)
 > * In simplest terms, this is data that provides information about other data. Metadata don't give information about the content of data, like the image or media itself, however, gives information on things like author, date created, date modified, and file size. 
+
 ![](https://miro.medium.com/max/1838/1*3i2e6PueZaRJ5T1SJf4X6w.png)
 # Computer Network
 > * Connected computing devices that can exchange data and share resources with each other. A very prominent example of this would be the Internet, which connects millions of people all over the world.
+
 ![](https://www.tutorialandexample.com/wp-content/uploads/2019/09/Computer-Network.png)
 # Parallel/Distributed computing Protocol
 > * Parallel computing: breaking up a task into smaller pieces and executing those pieces at the same time. An example of this would be if a software company used to run an algorithm sequentially on one server. As more users start using their app, the company could decide to rewrite the program to be parallel.
 > * Distributed computing: consists of multiple software components that are on multiple computers, but run as a single system. An example of this would be massively multiplayer online games to peer-to-peer applications.
+
 ![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 # TCP/IP
 > * TCP: Transmission Control Protocol is used for organizing data in a way that ensures the secure transmission between the server and client
@@ -41,6 +46,7 @@ IP: Internet Protocol are the identifier that allows information to be sent betw
 > > * Model: Handles data logic
 > > * View: It displays the information from the model to the user
 > > * Controller: It controls the data flow into a model object and updates the view whenever data changes
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/1200px-MVC-Process.svg.png)
 # CRUD
 > * [Crud Operations](https://5hackers.tk/crud)
@@ -54,6 +60,7 @@ IP: Internet Protocol are the identifier that allows information to be sent betw
 # Async
 > * [Async CRUD Operations](https://5hackers.tk/crud_api)
 > * tasks performed without dependency on each other. The purpose of async is to simplify the syntax necessary to consume promise-based APIs.
+
 ![](http://blogs.quovantis.com/wp-content/uploads/2015/08/Synchronous-vs.-asynchronous.jpg)
 # REST
 > * architectural system centered around resources and hypermedia. The data can be used to GET, PUT, POST and DELETE data types, which refers to the reading, updating, creating and deleting of operations concerning resources.
@@ -62,6 +69,7 @@ IP: Internet Protocol are the identifier that allows information to be sent betw
 > * Application Programming Interface, collection of software protocols that a developer can access through contract or agreement
 # OOP
 > * Object-oriented programming is a computer programming model that organizes software design around data, or objects, rather than functions and logic.
+
 ![](https://www.imaginarycloud.com/blog/content/images/2021/07/OOP_4p.png)
 # Class
 > * template for creating objects, providing initial values for state and implementations of behavior. Classes are used to create and manage new objects and support inheritance—a key ingredient in object-oriented programming and a mechanism of reusing code.
@@ -81,7 +89,9 @@ IP: Internet Protocol are the identifier that allows information to be sent betw
 > * Process of arranging items in ascending or descending order. Sorting is important in programming for the same reason it is important in everyday life. It is easier and faster to locate items in a sorted list than unsorted. Sorting algorithms can be used in a program to sort an array for later searching or writing out to an ordered file or report.
 # Search-Linear/Binary
 > * Search that finds an element in the list by searching the element sequentially until the element is found in the list. This ties into the importance of Sorting things in a list. 
+
 ![](https://www.google.com/search?q=Search-Linear/Binary&client=safari&rls=en&sxsrf=APq-WBsl-EvOxfqlpZbR1WlkCAETPC9Eaw:1643745359842&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjL3JjSpN_1AhUdJUQIHRwQAAwQ_AUoAXoECAEQAw&biw=1294&bih=745&dpr=2#imgrc=Os9-bDNgwza19M)
 # Blueprints
 > * visual scripting, is a programming language done within Unreal. Visual scripting is coding via a drag-and-drop method, connecting graphics rather than text.
+
 ![](https://boxbase.org/entries/2019/jan/20/blueprints/delay.png)
