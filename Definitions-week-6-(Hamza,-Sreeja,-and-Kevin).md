@@ -8,6 +8,7 @@
 # Nibble/Byte
 > * A Nibble is 4 bits; The nibble is used to describe the amount of memory used to store a digit of a number stored in packed decimal format within an IBM mainframe (high-performance computers with large amounts of memory and processors). 
 > * A Byte us 8 bits; A byte is the unit most computers use to represent a character such as a letter, number or typographic symbol. Each byte can hold a string of bits that need to be used in a larger unit for application purposes.
+
 ![](https://www.dataunitconverter.com/blog/images/bit-nibble-byte-1.png)
 # Lossless/Lossy Compression
 > * Lossless Compression: A type of data compression that allows the original data to be perfectly reconstructed from the compressed data. This is generally used for applications that cannot tolerate any difference between the original and reconstructed data such as text compression.
