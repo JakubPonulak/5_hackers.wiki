@@ -1,7 +1,9 @@
 ## Code
 
 [main_page.html](https://github.com/JakubPonulak/5_hackers/blob/main/templates/main_page.html)
+
 HTML sections on lines 104-109
+
 JS sections on lines 141-181
 
 ## Video
