@@ -50,9 +50,9 @@ JS sections on lines 141-181
 
    a. Describes two calls to the procedure identified in written response 3. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 
-   First Call
+   First Call:
 
-   Second Call
+   Second Call:
 
    b. Describes what condition(s) is being tested by each call to the procedure
 
