@@ -51,4 +51,24 @@ procedure that:
       * Implements an algorithm that includes sequencing, selection,
       and iteration 
 
+   b. The second program code segment must show where your
+student-developed procedure is being called in your program.
+
+   c. Describe in general what the identified procedure does and how it
+contributes to the overall functionality of the program
+
+   d. Explains in detailed steps how the algorithm implemented in the
+identified procedure works. Your explanation must be detailed
+enough for someone else to recreate it.
+
+4. Provide a written response that does all three of the following:
+
+   a. Describes two calls to the procedure identified in written response
+3c. Each call must pass a different argument(s) that causes a
+different segment of code in the algorithm to execute.
+
+First Call
+
+Second Call
+
  
