@@ -43,10 +43,12 @@ call to that procedure.
    a. The first program code segment must be a student-developed
 procedure that:
 
-      □ Defines the procedure’s name and return type (if necessary)
-      □ Contains and uses one or more parameters that have an effect
+      * Defines the procedure’s name and return type (if necessary)
+
+      * Contains and uses one or more parameters that have an effect
       on the functionality of the procedure
-      □ Implements an algorithm that includes sequencing, selection,
+
+      * Implements an algorithm that includes sequencing, selection,
       and iteration 
 
  
