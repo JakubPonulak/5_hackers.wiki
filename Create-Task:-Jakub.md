@@ -28,6 +28,24 @@ JS sections on lines 141-181
 
    a. The first program code segment must show how data have been stored in the list. 
 
+   ```
+   let websitePages = '{"website_pages":[' +
+            '{"name":"Hamza", "path":"/hamza/"},' +
+            '{"name":"Jakub", "path":"/jakub/"},' +
+            '{"name":"Kevin", "path":"/kevin/"},' +
+            '{"name":"Sreeja", "path":"/sreeja/"},' +
+            '{"name":"Tristan", "path":"/tristan/"},' +
+            '{"name":"Math", "path":"/math/"},' +
+            '{"name":"History", "path":"/history/"},' +
+            '{"name":"Science", "path":"/sci/"},' +
+            '{"name":"Literature", "path":"/lit/"},' +
+            '{"name":"Periodic Table", "path":"/periodictable/"},' +
+            '{"name":"API Collection", "path":"/api_collection/"},' +
+            '{"name":"CRUD", "path":"/crud/"},' +
+            '{"name":"Async CRUD", "path":"/crud_api/"},' +
+            '{"name":"Search (Database)", "path":"/crud/search/"}]}';
+
+   ```
    b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. 
 
    c.  Identify the name of the list being used in this response
