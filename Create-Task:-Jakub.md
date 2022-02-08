@@ -14,6 +14,8 @@ JS sections on lines 141-181
 
    a. Describes the overall purpose of the program
 
+    The purpose of my program, a page search bar, is to enable users of our website to navigate through the website's pages more easily as compared to using the navigation bar. It allows users to type in the name of a page and instantly access a link to said page. 
+
    b. Describes what functionality of the program is demonstrated in the video
 
    c. Describes the input and output of the program demonstrated in the video
