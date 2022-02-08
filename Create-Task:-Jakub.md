@@ -18,7 +18,7 @@ JS sections on lines 141-181
 
    b. Describes what functionality of the program is demonstrated in the video
 
-   The video demonstrates the program's main input and outputs. 
+   The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any.  
 
    c. Describes the input and output of the program demonstrated in the video
 
