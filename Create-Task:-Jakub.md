@@ -18,9 +18,11 @@ JS sections on lines 141-181
 
    b. Describes what functionality of the program is demonstrated in the video
 
-
+   The video demonstrates the program's main input and outputs. 
 
    c. Describes the input and output of the program demonstrated in the video
+
+   The input of the function is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar.
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
