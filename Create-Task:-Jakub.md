@@ -56,7 +56,11 @@ JS sections on lines 141-181
    ```
    c.  Identify the name of the list being used in this response
 
+   The name of the list is "websitePages"
+
    d. Describe what the data contained in the list represent in your program
+
+    The data stored in the list represent page names and the paths for their individual links.
 
    e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list 
 
