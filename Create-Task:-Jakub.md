@@ -52,7 +52,6 @@ JS sections on lines 141-181
    let link = list.website_pages[i].path
    let title = list.website_pages[i].name
    let output =`<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in #searchResult
-   document.getElementById('searchResult').innerHTML += output
    ```
    c.  Identify the name of the list being used in this response
 
