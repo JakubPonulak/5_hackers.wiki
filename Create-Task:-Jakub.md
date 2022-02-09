@@ -104,6 +104,11 @@ JS sections on lines 141-181
    ```
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
+   ```
+   <input type="text" id="SearchInput" onkeyup="SearchMain()" placeholder="Search for pages" title="Search for pages">
+   <!-- here the search function is called with "onkeyup", meaning whenever a key input is let go.
+    This allows users to make searches without hitting a submit button -->
+   ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
