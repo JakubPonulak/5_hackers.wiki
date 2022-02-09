@@ -14,15 +14,15 @@ JS sections on lines 141-181
 
    a. Describes the overall purpose of the program
 
-**   The purpose of my program, a page search bar, is to enable users of our website to navigate through the website's pages more easily as compared to using the navigation bar. It allows users to type in the name of a page and instantly access a link to said page. **
+   ** The purpose of my program, a page search bar, is to enable users of our website to navigate through the website's pages more easily as compared to using the navigation bar. It allows users to type in the name of a page and instantly access a link to said page. **
 
    b. Describes what functionality of the program is demonstrated in the video
 
-**   The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any.  **
+   ** The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any. **
 
    c. Describes the input and output of the program demonstrated in the video
 
-**   The input of the function is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar.**
+   ** The input of the function is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar. **
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
