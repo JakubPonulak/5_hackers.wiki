@@ -110,11 +110,11 @@ JS sections on lines 141-181
    ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
-   This procedure takes the input of the user and checks it agains items in the list. If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links.
+   **This procedure takes the user's input, changed it to be all uppercase (so that the search is not case-sensitive), and checks it agains items in the list "websitePages". If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links. If the input is left blank, the procedure changes the HTML elements to show "No Result"**
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
-   
+  The algorithm uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input is matches part of the list, the algorithm takes the item or items from the list that match, and convert it into a link with a unique name and path.
 
 4. Provide a written response that does all three of the following:
 
