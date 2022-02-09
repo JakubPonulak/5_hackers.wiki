@@ -111,7 +111,7 @@ JS sections on lines 141-181
    ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
-   **This procedure takes the user's input, changed it to be all uppercase (so that the search is not case-sensitive), and checks it agains items in the list "websitePages". If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links. If the input is left blank, the procedure changes the HTML elements to show "No Result"**
+   **This procedure takes the user's input, changed it to be all uppercase (so that the search is not case-sensitive), and checks it agains items in the list "websitePages". If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links. Depending on the category of the page, the link will be displayed in a different color. If the input is left blank, the procedure changes the HTML elements to show "No Result"**
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
