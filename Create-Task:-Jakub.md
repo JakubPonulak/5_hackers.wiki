@@ -18,11 +18,11 @@ JS sections on lines 141-181
 
    b. Describes what functionality of the program is demonstrated in the video
 
-   ** The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any. **
+   **The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any.**
 
    c. Describes the input and output of the program demonstrated in the video
 
-   ** The input of the function is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar. **
+   **The input of the function is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar.**
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
@@ -56,15 +56,15 @@ JS sections on lines 141-181
    ```
    c.  Identify the name of the list being used in this response
 
-**   The name of the list is "websitePages"**
+   **The name of the list is "websitePages"**
 
    d. Describe what the data contained in the list represent in your program
 
-**    The data stored in the list represent page names and the paths for their individual links.**
+   **The data stored in the list represent page names and the paths for their individual links.**
 
    e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list 
 
-**   If I had not used a list, I would have needed to include all the page names and paths in the function, which would have made it a lot longer, and would also make adding more pages a longer process.**
+   **If I had not used a list, I would have needed to include all the page names and paths in the function, which would have made it a lot longer, and would also make adding more pages a longer process.**
 
 3. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure. 
 
