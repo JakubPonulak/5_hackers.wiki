@@ -120,20 +120,20 @@ JS sections on lines 141-181
 
    a. Describes two calls to the procedure identified in written response 3. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 
-   First Call:
+   First Call: **An input is typed into the search bar that matches one of the items in the "websitePages" list.**
 
-   Second Call:
+   Second Call: **The search bar is left blank**
 
    b. Describes what condition(s) is being tested by each call to the procedure
 
-   Condition(s) tested by the first call:
+   Condition(s) tested by the first call: **If any of the items in the list are the same as the input.**
 
-   Condition(s) tested by the second call:
+   Condition(s) tested by the second call: **Whether the input is equal to null (' ')**
 
    c. Identifies the result of each call
 
-   Result of the first call:
+   Result of the first call: **The program changes the result into links for the pages that match the user's input.**
 
-   Result of the second call:
+   Result of the second call: **The program changes the result to simple text that reads. "No result.
 
  
