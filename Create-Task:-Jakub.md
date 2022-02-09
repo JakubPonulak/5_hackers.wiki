@@ -114,7 +114,7 @@ JS sections on lines 141-181
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
-  The algorithm uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input is matches part of the list, the algorithm takes the item or items from the list that match, and convert it into a link with a unique name and path.
+   **The algorithm uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input is matches part of the list, the algorithm takes the item or items from the list that match, and convert it into a link with a unique name and path.**
 
 4. Provide a written response that does all three of the following:
 
