@@ -62,7 +62,7 @@ JS sections on lines 141-181
 
    **The data stored in the list represent page names and the paths for their individual links.**
 
-   e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list 
+   e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list. It would also been more difficult or would require more code to classify the pages into specific categories.
 
    **If I had not used a list, I would have needed to include all the page names and paths in the function, which would have made it a lot longer, and would also make adding more pages a longer process.**
 
