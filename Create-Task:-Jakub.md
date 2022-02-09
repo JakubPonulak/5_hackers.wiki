@@ -98,8 +98,8 @@ JS sections on lines 141-181
                document.getElementById('searchResult').innerHTML = "No Results"
                document.getElementById('searchResult').style.color = 'red'
            }
-          }
-         }
+       }
+   }
 
    ```
    b. The second program code segment must show where your student-developed procedure is being called in your program.
