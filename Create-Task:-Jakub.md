@@ -77,6 +77,7 @@ JS sections on lines 141-181
       * Implements an algorithm that includes sequencing, selection, and iteration 
 
    ```
+
 function SearchMain() {
     let list = JSON.parse(websitePages); // this allows the JSON array above to be used in JavaScript
     let input = document.getElementById('SearchInput');
@@ -96,6 +97,7 @@ function SearchMain() {
         }
        }
       }
+
    ```
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
