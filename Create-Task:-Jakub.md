@@ -111,7 +111,11 @@ JS sections on lines 141-181
    ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
+   This procedure takes the input of the user and checks it agains items in the list. If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links.
+
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
+
+   
 
 4. Provide a written response that does all three of the following:
 
