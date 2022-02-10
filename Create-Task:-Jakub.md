@@ -122,30 +122,30 @@ JS sections on lines 141-181
    ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
-   **This procedure takes the user's input, changed it to be all uppercase (so that the search is not case-sensitive), and checks it agains items in the list "websitePages". If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links. Depending on the category of the page, the link will be displayed in a different color. If the input is left blank, the procedure changes the HTML elements to show "No Result"**
+   **This procedure is dependent on one parameter, "DebugMode", being set to true or false. If it is set to false, the procedure takes the user's input, changes it to be all uppercase (so that the search is not case-sensitive), and checks it agains items in the list "websitePages". If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links. Depending on the category of the page, the link will be displayed in a different color. If the input is left blank, the procedure changes the HTML elements to show "No Result". However, if "DebugMode" is set to true, the procedure returns all the items in the list along with the "No Result" message, no matter what the user's input is.**
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
-   **The algorithm uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input is matches part of the list, the algorithm takes the item or items from the list that match, and convert it into a link with a unique name and path.**
+   **The algorithm (for when "DebugMode" is set to false) uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input matches part of the list, the algorithm takes the item or items from the list that match, and convert it into a link with a unique name and path.**
 
 4. Provide a written response that does all three of the following:
 
    a. Describes two calls to the procedure identified in written response 3. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 
-   First Call: **An input is typed into the search bar that matches one of the items in the "websitePages" list. For example, the user types in "Math", one of the items in "websitePages".**
+   First Call: **The user sets "DebugMode" equal to false in the parameters of the function when it is called in HTML.**
 
-   Second Call: **The search bar is left blank**
+   Second Call: **The user sets "DebugMode" equal to true in the parameters of the function when it is called in HTML.**
 
    b. Describes what condition(s) is being tested by each call to the procedure
 
-   Condition(s) tested by the first call: **If any of the items in the list are the same as the input, and what category they are in.**
+   Condition(s) tested by the first call: **The condition tested is if "DebugMode" is set to false, which means the program should run normally.**
 
-   Condition(s) tested by the second call: **Whether the input is equal to null (' ')**
+   Condition(s) tested by the second call: **The condition tested is if "DebugMode" is set to anything except false (using else statement), which means the program should run in Debugging Mode.**
 
    c. Identifies the result of each call
 
-   Result of the first call: **The program changes the result into links for the pages that match the user's input. In this example, the program would return a link to the "Math" page, in the color red.**
+   Result of the first call: **The function runs normally, which means that list items matching the user's input are printed below the search bar as a link.**
 
-   Result of the second call: **The program changes the result to simple text that reads "No result".**
+   Result of the second call: **The procedure runs in Debugging Mode, which means that all the items in the list and the "No Results" message are printed underneath the search bar. This is so that programers can test the procedure and find errors easily.**
 
  
