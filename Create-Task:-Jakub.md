@@ -29,29 +29,31 @@ JS sections on lines 141-181
    a. The first program code segment must show how data have been stored in the list. 
 
    ```
-   let websitePages = '{"website_pages":[' +
-         '{"name":"Hamza", "path":"/hamza/"},' +
-         '{"name":"Jakub", "path":"/jakub/"},' +
-         '{"name":"Kevin", "path":"/kevin/"},' +
-         '{"name":"Sreeja", "path":"/sreeja/"},' +
-         '{"name":"Tristan", "path":"/tristan/"},' +
-         '{"name":"Math", "path":"/math/"},' +
-         '{"name":"History", "path":"/history/"},' +
-         '{"name":"Science", "path":"/sci/"},' +
-         '{"name":"Literature", "path":"/lit/"},' +
-         '{"name":"Periodic Table", "path":"/periodictable/"},' +
-         '{"name":"API Collection", "path":"/api_collection/"},' +
-         '{"name":"CRUD", "path":"/crud/"},' +
-         '{"name":"Async CRUD", "path":"/crud_api/"},' +
-         '{"name":"Search (Database)", "path":"/crud/search/"}]}';
+   let websitePages =
+            [
+                {"name":"Hamza", "path":"/hamza/"},
+                {"name":"Jakub", "path":"/jakub/"},
+                {"name":"Kevin", "path":"/kevin/"},
+                {"name":"Sreeja", "path":"/sreeja/"},
+                {"name":"Tristan", "path":"/tristan/"},
+                {"name":"Math", "path":"/math/"},
+                {"name":"History", "path":"/history/"},
+                {"name":"Science", "path":"/sci/"},
+                {"name":"Literature", "path":"/lit/"},
+                {"name":"Periodic Table", "path":"/periodictable/"},
+                {"name":"API Collection", "path":"/api_collection/"},
+                {"name":"CRUD", "path":"/crud/"},
+                {"name":"Async CRUD", "path":"/crud_api/"},
+                {"name":"Search (Database)", "path":"/crud/search/"}
+            ] ;
 
    ```
    b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. 
 
    ```
    for (i = 0; i < websitePages.length; i++)
-      let link = list.website_pages[i].path
-      let title = list.website_pages[i].name
+      let link = list[i].path
+      let title = list[i].name
       let output =`<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in #searchResult
    ```
    c.  Identify the name of the list being used in this response
@@ -78,35 +80,44 @@ JS sections on lines 141-181
 
    ```
 
-   function SearchMain() {
-       let list = JSON.parse(websitePages); // this allows the JSON array above to be used in JavaScript
-       let input = document.getElementById('SearchInput');
-       let filter = input.value.toUpperCase(); // the user's input is changed to uppercase so that the search is not case-sensitive        
-       document.getElementById('searchResult').innerHTML = '| ' // this line makes the output blank whenever the function is called so that 
-       previous information is removed
-       for (i = 0; i < websitePages.length; i++) { // this section goes through the items in my array and checks if the user's input is the 
-       same as any object name
-           if (list.website_pages[i].name.toUpperCase().includes(filter)) { //using include function allows users to only input part of the 
-           page name instead of the whole thing
-               let link = list.website_pages[i].path
-               let title = list.website_pages[i].name
-               let output =`<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in #searchResult
-               document.getElementById('searchResult').innerHTML += output
-               document.getElementById('searchResult').style.color = 'white'
-           }
-           if (filter === '') { //in case the user leaves the input blank, this statements causes the function to return "No Results"
-               document.getElementById('searchResult').innerHTML = "No Results"
-               document.getElementById('searchResult').style.color = 'red'
-           }
-       }
-   }
+   function SearchMain(list = websitePages, textcolor = 'white',nullcolor = 'red', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false, NoRText = 'No Results') {
+            let input = document.getElementById(SearchID);
+            let filter = input.value.toUpperCase(); // the user's input is changed to uppercase so that the search is not case-sensitive
+            document.getElementById(ResultID).innerHTML = '| ' 
+            if (DebugMode === false) {
+                for (i = 0; i < list.length; i++) { 
+                    if (list[i].name.toUpperCase().includes(filter)) { 
+                        let link = list[i].path
+                        let title = list[i].name
+                        let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
+                        document.getElementById(ResultID).innerHTML += output
+                        document.getElementById(ResultID).style.color = textcolor
+                    }
+                    if (filter === '') { 
+                        document.getElementById(ResultID).innerHTML = NoRText
+                        document.getElementById(ResultID).style.color = nullcolor
+                    }
+                }
+            }
+            else {
+                for (i = 0; i < list.length; i++) {
+                    let link = list[i].path
+                    let title = list[i].name
+                    let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
+                    document.getElementById(ResultID).innerHTML += output
+                    document.getElementById(ResultID).style.color = textcolor
+                }
+                document.getElementById(ResultID).innerHTML += '<br>' + `<p id='NoRText'>${NoRText}</p>`
+                document.getElementById('NoRText').style.color = nullcolor
+                }
+        }
 
    ```
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
    ```
-   <input type="text" id="SearchInput" onkeyup="SearchMain()" placeholder="Search for pages" title="Search for pages">
-   <!-- here the search function is called with "onkeyup", meaning whenever a key input is let go.
+   <input type="text" id="SearchInput" onkeyup="SearchMain(list = websitePages, textcolor = 'grey', nullcolor = 'blueviolet', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false)" placeholder="Search for pages" title="Search for pages">
+    <!-- here the search function is called with "onkeyup", meaning whenever a key input is let go.
     This allows users to make searches without hitting a submit button -->
    ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
