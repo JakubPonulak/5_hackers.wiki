@@ -135,6 +135,6 @@ JS sections on lines 141-181
 
    Result of the first call: **The program changes the result into links for the pages that match the user's input. In this example, the program would return a link to the "Math" page, in the color red.**
 
-   Result of the second call: **The program changes the result to simple text that reads "No result." **
+   Result of the second call: **The program changes the result to simple text that reads "No result".**
 
  
