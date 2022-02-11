@@ -1,10 +1,11 @@
 ## Code
 
-[main_page.html](https://github.com/JakubPonulak/5_hackers/blob/main/templates/main_page.html)
+One of many places where you can find the code for the Mini Quizzes.
+[history.html](https://github.com/JakubPonulak/5_hackers/blob/main/templates/class_topics/history.html)
 
-HTML sections on lines 104-109
+A single canvas element at the bottom of each subject page is where the quizzes are displayed, too.
 
-JS sections on lines 141-181
+The JS actually runs the quizzes. It is at the bottom of each subject page. ( Soon it will only be present in base.html )
 
 ## Video
 
@@ -14,15 +15,15 @@ JS sections on lines 141-181
 
    a. Describes the overall purpose of the program
 
-   **The purpose of my program, a page search bar, is to enable users of our website to navigate through the website's pages more easily as compared to using the navigation bar. It allows users to type in the name of a page and instantly access a link to said page.**
+   **The purpose of my program is to allow users to engage in our website further and deeper. I am trying to make our viewers actually learn and understand the information on our website and prove themselves with a small challenge.**
 
    b. Describes what functionality of the program is demonstrated in the video
 
-   **The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any.**
+   **NOT DONE YET.**
 
    c. Describes the input and output of the program demonstrated in the video
 
-   **The input of the program is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar.**
+   **There are many inputs and outputs in my program. One input is the question data. If the subject is math, the math question data is inputted. Another input may be the player input by clicking on a answer and then clicking submit. One output is the questions to the screen. Another output is whether or not the player selected the correct answer.**
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
@@ -208,10 +209,23 @@ JS sections on lines 141-181
    b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. 
 
    ```
-   for (i = 0; i < list.length; i++) {
-        let link = list[i].path
-        let title = list[i].name
-        let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
+   for (let i = 1; i < question.length - 1; i++) {
+
+            ctx.fillStyle = 'lightblue'
+            ctx.strokeStyle = 'lightblue'
+            if (
+                mouseX > 500 &&
+                mouseX < 1500 &&
+                mouseY > -30 + 80 + (i - 1) * ((c.height - 200) / questionCount) &&
+                mouseY < -30 + 80 + (i) * ((c.height - 200) / questionCount)
+            ) drawRoundedRect(500, -25 + 80 + (i - 1) * ((c.height - 200) / questionCount), 300, 30, 0.1)
+
+            ctx.fillStyle = 'black'
+            writeText(i + ': ', 500,  80 + (i - 1) * ((c.height - 200) / questionCount), 25)
+            ctx.fillStyle = 'red'
+            writeText(question[i + 1], 515 + i.toString().length * 25,  80 + (i - 1) * ((c.height - 200) / questionCount), 25)
+
+        }
    ```
    c.  Identify the name of the list being used in this response
 
