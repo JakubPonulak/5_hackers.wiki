@@ -129,15 +129,15 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
    ```
    c.  Identify the name of the list being used in this response
 
-   **The name of the list is "websitePages"**
+   **The name of the list / dictionary is "miniQuizzesData"**
 
    d. Describe what the data contained in the list represent in your program
 
-   **The data stored in the list represent page names and the paths for their individual links.**
+   **The data stored in the list represents the type of questions, the number of answers, the location of correct answers amongst the possible answers, and of course the questions themselves.**
 
    e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list. 
 
-   **If I had not used a list, I would have needed to include all the page names and paths in the function, which would have made it a lot longer, and would also make adding more pages a longer process. It would also been more difficult or would require more code to classify the pages into specific categories. Using an external list (as a parameter) also allows other programers to use their own lists instead of modifying the program.**
+   **If I had not used a list, it would have been a monstrously difficult task to somehow get a bunch of questions together to make a randomized mini quiz function. With dictionaries and lists I can efficiently store information about the questions, where the answers are and which questions to give the user.**
 
 3. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure. 
 
@@ -149,7 +149,52 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
 
       * Implements an algorithm that includes sequencing, selection, and iteration 
 
-  ``` test ```
+  ``` ctx.fillStyle = 'white';
+            ctx.lineWidth = 18
+            ctx.strokeStyle = 'black';
+            drawRoundedRect(20, 20, c.width - 40, c.height - 40, 0.2)
+
+            ctx.lineWidth = 10;
+            ctx.strokeStyle = 'lightblue';
+            drawRoundedRect(20, 20, c.width - 40, c.height - 40, 0.2)
+
+            ctx.fillStyle = 'red'
+            ctx.font = 'bold 32px serif';
+
+            writeText(question[1], 40, 80, 26)
+
+            let questionCount = question.length - 2
+
+
+
+            for (let i = 1; i < question.length - 1; i++) {
+
+                ctx.fillStyle = 'lightblue'
+                ctx.strokeStyle = 'lightblue'
+                if (
+                    mouseX > 500 &&
+                    mouseX < 1500 &&
+                    mouseY > -30 + 80 + (i - 1) * ((c.height - 200) / questionCount) &&
+                    mouseY < -30 + 80 + (i) * ((c.height - 200) / questionCount)
+                ) drawRoundedRect(500, -25 + 80 + (i - 1) * ((c.height - 200) / questionCount), 300, 30, 0.1)
+
+                ctx.fillStyle = 'black'
+                writeText(i + ': ', 500,  80 + (i - 1) * ((c.height - 200) / questionCount), 25)
+                ctx.fillStyle = 'red'
+                writeText(question[i + 1], 515 + i.toString().length * 25,  80 + (i - 1) * ((c.height - 200) / questionCount), 25)
+
+            }
+
+            ctx.beginPath();
+            ctx.strokeStyle = 'black';
+            ctx.lineWidth = 5;
+            ctx.moveTo(c.width / 2 - 30, 50);
+            ctx.lineTo(c.width / 2 - 30, c.height - 50);
+            ctx.stroke();
+
+        }
+
+        animate() ```
 
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
