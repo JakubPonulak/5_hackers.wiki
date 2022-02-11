@@ -7,7 +7,7 @@ HTML sections on lines 104-109
 JS sections on lines 141-181
 
 ## Video
-[![Demo Vid]({https://drive.google.com/file/d/1IJncaqUd8cx7Au6ghRfoHuOqOGHfDosu/view?usp=sharing})]({https://drive.google.com/file/d/1FuN8fnaVFJDrw8pXuk-n1yXjj10uvQ6b/view?usp=sharing} "Demonstration Video")
+[![Demonstration Video]({https://static.vecteezy.com/system/resources/thumbnails/002/272/250/small/browser-search-bar-template-simple-minimal-design-with-magnifying-glass-search-icon-free-free-vector.jpg})]({https://drive.google.com/file/d/1FuN8fnaVFJDrw8pXuk-n1yXjj10uvQ6b/view?usp=sharing} "Demonstration Video")
 
 ## Written Response
 
