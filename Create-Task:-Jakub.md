@@ -84,7 +84,7 @@ JS sections on lines 141-181
 
    ```
 
-function SearchMain(list = websitePages, textcolor = 'white',nullcolor = 'red', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false, NoRText = 'No Results') {
+   function SearchMain(list = websitePages, textcolor = 'white',nullcolor = 'red', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false, NoRText = 'No Results') {
             let input = document.getElementById(SearchID);
             let filter = input.value.toUpperCase(); // the user's input is changed to uppercase so that the search is not case-sensitive
             document.getElementById(ResultID).innerHTML = '| ' 
