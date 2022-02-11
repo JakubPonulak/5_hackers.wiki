@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-Progress report (Week 3):
+### Progress report (Week 3):
 
 - Backgrounds for About Me pages have been revamped and customized. Each About Me page has a unique background representing some part of the developer.
 
