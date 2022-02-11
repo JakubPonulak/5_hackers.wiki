@@ -35,14 +35,7 @@ a. This code
 
 b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.
 
-<!-- Extending the predefined project layout -->
-{% extends "layouts/base.html" %}
 
-<!- This variable sets name of browser tab  -->
-{% set project = "Physics" %}
-
-<!- This is a replacement block for Body in base.html -->
-{% block body %}
     <style>
         body {
             text-align: center;
