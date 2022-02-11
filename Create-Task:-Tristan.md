@@ -104,107 +104,7 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
 
     }
 
-    function drawRoundedRect(x, y, width, height, roundness) {
-
-        let smallSide = width > height ? height : width
-
-        ctx.beginPath();
-        ctx.moveTo(x + roundness * smallSide / 2, y);
-        ctx.lineTo(x + width - roundness * smallSide / 2, y);
-        ctx.quadraticCurveTo(x + width, y, x + width, y + roundness * smallSide / 2);
-        ctx.lineTo(x + width, y + height - roundness * smallSide / 2);
-        ctx.quadraticCurveTo(x + width, y + height, x + width - roundness * smallSide / 2, y + height);
-        ctx.lineTo(x + roundness * smallSide / 2, y + height);
-        ctx.quadraticCurveTo(x, y + height, x, y + height - roundness * smallSide / 2);
-        ctx.lineTo(x, y + roundness * smallSide / 2);
-        ctx.quadraticCurveTo(x, y, x + roundness * smallSide / 2, y);
-
-        ctx.fill();
-        ctx.stroke();
-
-    }
-
-    function writeText(text, x, y, cutoff) {
-
-        for (let i = 0; i < Math.ceil(text.length / cutoff); i++) {
-
-            ctx.fillText(text.substr(i * cutoff, cutoff), x, y + 30 * i)
-
-        }
-
-    }
-
-    let mouseX;
-    let mouseY;
-
-    c = document.getElementById('miniQuiz');
-
-    c.addEventListener('mousemove', e => {
-            mouseX = e.offsetX;
-            mouseY = e.offsetY;
-
-            console.log(mouseX)
-    });
-
-    let question = miniQuizzesData.math[Math.floor(Math.random() * miniQuizzesData.math.length)]
-
-    c.width = 1000
-    c.height = 500
-
-    ctx = c.getContext("2d");
-
-    function animate() {
-        requestAnimationFrame( animate )
-
-
-        ctx.fillStyle = 'white';
-        ctx.lineWidth = 18
-        ctx.strokeStyle = 'black';
-        drawRoundedRect(20, 20, c.width - 40, c.height - 40, 0.2)
-
-        ctx.lineWidth = 10;
-        ctx.strokeStyle = 'lightblue';
-        drawRoundedRect(20, 20, c.width - 40, c.height - 40, 0.2)
-
-        ctx.fillStyle = 'red'
-        ctx.font = 'bold 32px serif';
-
-        writeText(question[1], 40, 80, 26)
-
-        let questionCount = question.length - 2
-
-
-
-        for (let i = 1; i < question.length - 1; i++) {
-
-            ctx.fillStyle = 'lightblue'
-            ctx.strokeStyle = 'lightblue'
-            if (
-                mouseX > 500 &&
-                mouseX < 1500 &&
-                mouseY > -30 + 80 + (i - 1) * ((c.height - 200) / questionCount) &&
-                mouseY < -30 + 80 + (i) * ((c.height - 200) / questionCount)
-            ) drawRoundedRect(500, -25 + 80 + (i - 1) * ((c.height - 200) / questionCount), 300, 30, 0.1)
-
-            ctx.fillStyle = 'black'
-            writeText(i + ': ', 500,  80 + (i - 1) * ((c.height - 200) / questionCount), 25)
-            ctx.fillStyle = 'red'
-            writeText(question[i + 1], 515 + i.toString().length * 25,  80 + (i - 1) * ((c.height - 200) / questionCount), 25)
-
-        }
-
-        ctx.beginPath();
-        ctx.strokeStyle = 'black';
-        ctx.lineWidth = 5;
-        ctx.moveTo(c.width / 2 - 30, 50);
-        ctx.lineTo(c.width / 2 - 30, c.height - 50);
-        ctx.stroke();
-
-    }
-
-    animate()
-
-</script>
+   
    ```
    b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. 
 
@@ -284,10 +184,10 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
         }
 
    ```
+
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
    ```
-
  requestAnimationFrame( animate )
 
    ```
