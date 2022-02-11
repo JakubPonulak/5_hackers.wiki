@@ -14,7 +14,9 @@ NOT DONE
 
 a. This code 
 
- let miniQuizzesData = {
+ {
+
+let miniQuizzesData = {
    
    science: [
   
@@ -88,7 +90,6 @@ b. The second program code segment must show the data in the same list being use
         <br>
         <img src="/static/assets/kevinImages/physicsL.jpg">
     </div>
-{% endblock %}
 
 c. Identify the name of the list being used in this response
 
