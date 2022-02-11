@@ -7,8 +7,7 @@ HTML sections on lines 104-109
 JS sections on lines 141-181
 
 ## Video
-<iframe src="https://drive.google.com/file/d/1FuN8fnaVFJDrw8pXuk-n1yXjj10uvQ6b/preview" width="640" height="480" allow="autoplay"></iframe>
-
+[Demonstration Video](https://drive.google.com/file/d/1FuN8fnaVFJDrw8pXuk-n1yXjj10uvQ6b/view?usp=sharing)
 ## Written Response
 
 1. Provide a written response that does all three of the following:
