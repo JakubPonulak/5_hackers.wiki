@@ -14,8 +14,6 @@ NOT DONE
 
 a. This code 
 
- {
-
 let miniQuizzesData = {
    
    science: [
