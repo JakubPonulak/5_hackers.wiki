@@ -18,11 +18,11 @@ JS sections on lines 141-181
 
    b. Describes what functionality of the program is demonstrated in the video
 
-   **The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item in the list matches the output, if any.**
+   **The video shows the function taking in an output, comparing it to an array, and returning varying results based on what item or items in the list match the output, if any.**
 
    c. Describes the input and output of the program demonstrated in the video
 
-   **The input of the program is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar.**
+   **The input of the program is the search bar found on the front page of our website, while the output is the links that show up underneath the search bar after a certain word is input into the search bar. Another output is the "No Results" message when the search bar is empty.**
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
@@ -126,7 +126,7 @@ JS sections on lines 141-181
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
-   **The algorithm (for when "DebugMode" is set to false) uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input matches part of the list, the algorithm takes the item or items from the list that match, and converts it into a link with a unique name and path.**
+   **The algorithm (for when "DebugMode" is set to false) uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input matches part of the list, the algorithm takes the item or items from the list that match, and converts it into a link with a unique name and path, or multiple links if the input matches more than one list item. It then changes the content of the ouput (an HTML element) to be that link or group of links.**
 
 4. Provide a written response that does all three of the following:
 
