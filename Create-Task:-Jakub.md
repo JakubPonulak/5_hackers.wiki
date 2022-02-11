@@ -51,10 +51,10 @@ JS sections on lines 141-181
    b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. 
 
    ```
-   for (i = 0; i < websitePages.length; i++)
-      let link = list[i].path
-      let title = list[i].name
-      let output =`<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in #searchResult
+   for (i = 0; i < list.length; i++) {
+        let link = list[i].path
+        let title = list[i].name
+        let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
    ```
    c.  Identify the name of the list being used in this response
 
