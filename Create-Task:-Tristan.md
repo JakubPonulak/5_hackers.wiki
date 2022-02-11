@@ -287,36 +287,30 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
    ```
-   <input type="text" id="SearchInput" onkeyup="SearchMain(list = websitePages, textcolor = 'grey', nullcolor = 'blueviolet', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false)" placeholder="Search for pages" title="Search for pages">
-    <!-- here the search function is called with "onkeyup", meaning whenever a key input is let go.
-    This allows users to make searches without hitting a submit button -->
+
+ requestAnimationFrame( animate )
+
    ```
+   The animate() function calls back the program to re-run every frame.
+
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
-   **This procedure is dependent on one parameter, "DebugMode", being set to true or false. If it is set to false, the procedure takes the user's input, changes it to be all uppercase (so that the search is not case-sensitive), and checks it agains items in the list "websitePages". If the input matches one or multiple items in the list, the procedure changes the result HTML element to show the names of the pages along with their respective links. If the input is left blank, the procedure changes the HTML elements to show "No Result". However, if "DebugMode" is set to true, the procedure returns all the items in the list along with the "No Result" message, no matter what the user's input is.**
+   NOT DONE
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
-   **The algorithm (for when "DebugMode" is set to false) uses a for loop, which uses a variable set to equal the length of "websitePages", to iterate through the items in the list "websitePages". Then, if the user's input matches part of the list, the algorithm takes the item or items from the list that match, and converts it into a link with a unique name and path.**
+   NOT DONE
 
 4. Provide a written response that does all three of the following:
 
    a. Describes two calls to the procedure identified in written response 3. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 
-   First Call: **The user sets "DebugMode" equal to false in the parameters of the function when it is called in HTML.**
-
-   Second Call: **The user sets "DebugMode" equal to true in the parameters of the function when it is called in HTML.**
+   NOT DONE
 
    b. Describes what condition(s) is being tested by each call to the procedure
 
-   Condition(s) tested by the first call: **The condition tested is if "DebugMode" is set to false, which means the program should run normally.**
-
-   Condition(s) tested by the second call: **The condition tested is if "DebugMode" is set to anything except false (using else statement), which means the program should run in Debugging Mode.**
+NOT DONE
 
    c. Identifies the result of each call
 
-   Result of the first call: **The function runs normally, which means that list items matching the user's input are printed below the search bar as a link.**
-
-   Result of the second call: **The procedure runs in Debugging Mode, which means that all the items in the list and the "No Results" message are printed underneath the search bar. This is so that programers can test the procedure and find errors easily.**
-
- 
+   NOT DONE
