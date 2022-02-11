@@ -26,9 +26,9 @@ JS sections on lines 141-181
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
-   a. The first program code segment must show how data have been stored in the list. 
+   a. The following code represents the object that holds the questions to the quizzes. It is in the form of a dictionary which holds question data as a list. 
 
-   ```<script>
+   ```
     let miniQuizzesData = {
 
         math: [
