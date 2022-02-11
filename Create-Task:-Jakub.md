@@ -58,7 +58,7 @@ JS sections on lines 141-181
    for (i = 0; i < list.length; i++) {
         let link = list[i].path
         let title = list[i].name
-        let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
+        let output = `<a href='${link}'>${title}</a>` + ' | ' 
    ```
    c.  Identify the name of the list being used in this response
 
@@ -84,20 +84,24 @@ JS sections on lines 141-181
 
    ```
 
-   function SearchMain(list = websitePages, textcolor = 'white',nullcolor = 'red', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false, NoRText = 'No Results') {
+function SearchMain(list = websitePages, textcolor = 'white',nullcolor = 'red', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false, NoRText = 'No Results') {
             let input = document.getElementById(SearchID);
             let filter = input.value.toUpperCase(); // the user's input is changed to uppercase so that the search is not case-sensitive
             document.getElementById(ResultID).innerHTML = '| ' 
             if (DebugMode === false) {
-                for (i = 0; i < list.length; i++) { 
-                    if (list[i].name.toUpperCase().includes(filter)) { 
-                        let link = list[i].path
-                        let title = list[i].name
-                        let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
+                for (x = 0; x < list.length; x++) { // this section goes through the items in my array and checks if the user's input is the same as any object name
+                    if (list[x].name.toUpperCase().includes(filter)) { //using include function allows users to only input part of the page name instead of the whole thing
+                        let link = list[x].path;
+                        let title = list[x].name;
+                        let output = `<a class='intlink' href='${link}'>${title}</a>` + ' | '; //this allows multiple links to be included in the result
                         document.getElementById(ResultID).innerHTML += output
-                        document.getElementById(ResultID).style.color = textcolor
+                        document.getElementById(ResultID).style.color = 'grey'
+                        let intlink = document.getElementsByClassName('intlink')
+                        for (y = 0; y < intlink.length; y++) {
+                            intlink[y].style.color = textcolor
+                        }
                     }
-                    if (filter === '') { 
+                    if (filter === '') { //in case the user leaves the input blank, this statements causes the function to return "No Results"
                         document.getElementById(ResultID).innerHTML = NoRText
                         document.getElementById(ResultID).style.color = nullcolor
                     }
@@ -115,7 +119,6 @@ JS sections on lines 141-181
                 document.getElementById('NoRText').style.color = nullcolor
                 }
         }
-
    ```
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
