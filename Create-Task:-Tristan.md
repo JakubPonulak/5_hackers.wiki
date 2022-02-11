@@ -149,48 +149,12 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
 
       * Implements an algorithm that includes sequencing, selection, and iteration 
 
-   ```
-
-   function SearchMain(list = websitePages, textcolor = 'white',nullcolor = 'red', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false, NoRText = 'No Results') {
-            let input = document.getElementById(SearchID);
-            let filter = input.value.toUpperCase(); // the user's input is changed to uppercase so that the search is not case-sensitive
-            document.getElementById(ResultID).innerHTML = '| ' 
-            if (DebugMode === false) {
-                for (i = 0; i < list.length; i++) { 
-                    if (list[i].name.toUpperCase().includes(filter)) { 
-                        let link = list[i].path
-                        let title = list[i].name
-                        let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
-                        document.getElementById(ResultID).innerHTML += output
-                        document.getElementById(ResultID).style.color = textcolor
-                    }
-                    if (filter === '') { 
-                        document.getElementById(ResultID).innerHTML = NoRText
-                        document.getElementById(ResultID).style.color = nullcolor
-                    }
-                }
-            }
-            else {
-                for (i = 0; i < list.length; i++) {
-                    let link = list[i].path
-                    let title = list[i].name
-                    let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
-                    document.getElementById(ResultID).innerHTML += output
-                    document.getElementById(ResultID).style.color = textcolor
-                }
-                document.getElementById(ResultID).innerHTML += '<br>' + `<p id='NoRText'>${NoRText}</p>`
-                document.getElementById('NoRText').style.color = nullcolor
-                }
-        }
-
-   ```
+  ``` test ```
 
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
-   ```
- requestAnimationFrame( animate )
+   ```requestAnimationFrame( animate )```
 
-   ```
    The animate() function calls back the program to re-run every frame.
 
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
