@@ -1,8 +1,14 @@
 1. Provide a written response that does all three of the following:
 
 a. Describes the overall purpose of the program
+
 b. Describes what functionality of the program is demonstrated in the video
+
+NOT DONE
+
 c. Describes the input and output of the program demonstrated in the video
+
+NOT DONE 
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
