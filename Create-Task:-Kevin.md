@@ -7,8 +7,10 @@ c. Describes the input and output of the program demonstrated in the video
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
 
+
 let miniQuizzesData = {
-     science: [
+   
+  science: [
 
     [1, 'What element has the atomic number    80?', 'Mercury', 'Oxygen', 'Nitrogen', 'Arsenic'],
     [1, 'What is the atomic mass   for Gold?', '196.97', '148.4', '156.92' , '123.1'],
