@@ -4,7 +4,7 @@
 
 HTML sections on lines 104-109
 
-JS sections on lines 141-198
+JS sections on lines 141-181
 
 ## Video
 
