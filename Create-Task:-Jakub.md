@@ -124,9 +124,9 @@ JS sections on lines 141-181
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
    ```
-   <input type="text" id="SearchInput" onkeyup="SearchMain(list = websitePages, textcolor = 'grey', nullcolor = 'blueviolet', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false)" placeholder="Search for pages" title="Search for pages">
+   <input type="text" id="SearchInput" onkeyup="SearchMain(list = websitePages, textcolor = '#7051fc', nullcolor = '#e30202', SearchID = 'SearchInput', ResultID = 'SearchResult', DebugMode = false)" placeholder="Search for pages" title="Search for pages">
     <!-- here the search function is called with "onkeyup", meaning whenever a key input is let go.
-    This allows users to make searches without hitting a submit button -->
+    This allows users to make searches without hitting a submit button -->   
    ```
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
