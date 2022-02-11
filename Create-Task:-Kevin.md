@@ -11,7 +11,6 @@ c. Describes the input and output of the program demonstrated in the video
 let miniQuizzesData = {
    
   science: [
-
     [1, 'What element has the atomic number    80?', 'Mercury', 'Oxygen', 'Nitrogen', 'Arsenic'],
     [1, 'What is the atomic mass   for Gold?', '196.97', '148.4', '156.92' , '123.1'],
     [1, 'What part of the cell contains the DNA and RNA?', 'Nucleus', 'cells', 'proteins', 'virus'],
