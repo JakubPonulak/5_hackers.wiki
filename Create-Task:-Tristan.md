@@ -194,11 +194,14 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
 
         }
 
-        animate() ```
+        animate() 
+```
 
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
-   ```requestAnimationFrame( animate )```
+   ```
+requestAnimationFrame( animate )
+```
 
    The animate() function calls back the program to re-run every frame.
 
