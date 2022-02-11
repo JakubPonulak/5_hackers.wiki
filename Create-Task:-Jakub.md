@@ -66,7 +66,7 @@ JS sections on lines 141-181
 
    e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list. 
 
-   **If I had not used a list, I would have needed to include all the page names and paths in the function, which would have made it a lot longer, and would also make adding more pages a longer process. It would also been more difficult or would require more code to classify the pages into specific categories.**
+   **If I had not used a list, I would have needed to include all the page names and paths in the function, which would have made it a lot longer, and would also make adding more pages a longer process. It would also been more difficult or would require more code to classify the pages into specific categories. Using an external list (as a parameter) also allows other programers to use their own lists instead of modifying the program.**
 
 3. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure. 
 
