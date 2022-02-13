@@ -2,9 +2,9 @@
 
 [main_page.html](https://github.com/JakubPonulak/5_hackers/blob/main/templates/main_page.html)
 
-HTML sections on lines 104-109
+HTML sections on lines 96-101
 
-JS sections on lines 141-181
+JS sections on lines 133-196
 
 ## Video
 [Demonstration Video](https://drive.google.com/file/d/1FuN8fnaVFJDrw8pXuk-n1yXjj10uvQ6b/view?usp=sharing)
