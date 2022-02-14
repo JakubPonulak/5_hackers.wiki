@@ -98,7 +98,7 @@ d. Describe what the data contained in the list represent in your program
 e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently if you did not use the list.
 
 
-Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
+3. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
 
 a. The first program code segment must be a student-developed procedure that:
 
@@ -108,8 +108,28 @@ Contains and uses one or more parameters that have an effect on the functionalit
 
 Implements an algorithm that includes sequencing, selection, and iteration
 
+b. The second program code segment must show where your student-developed procedure is being called in your program.
 
+c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
+NOT DONE YET 
+
+d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
+
+NOT DONE YET 
+4. Provide a written response that does all three of the following:
+
+a. Describes two calls to the procedure identified in written response 3. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
+
+NOT DONE
+
+b. Describes what condition(s) is being tested by each call to the procedure
+
+NOT DONE
+
+c. Identifies the result of each call
+
+NOT DONE
 
 
 
