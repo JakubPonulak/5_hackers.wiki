@@ -13,86 +13,13 @@ NOT DONE
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
-a. This code represents the object that holds the questions to the quizzes. It is in the form of a dictionary that holds question data as a list.
-
-let miniQuizzesData = {
-   
-   science: [
-  
-    [1, 'What element has the atomic number    80?', 'Mercury', 'Oxygen', 'Nitrogen', 'Arsenic'],
-    [1, 'What is the atomic mass   for Gold?', '196.97', '148.4', '156.92' , '123.1'],
-    [1, 'What part of the cell contains the DNA and RNA?', 'Nucleus', 'cells', 'proteins', 'virus'],
-    [1, 'What is the threadlike structure that carries our genetic information? ', 'Chromosomes' , 'DNA' , 'Nucleus' , 'cells'],
-    [1, 'What is the powerhouse of the cell?', 'Mitochondria, nucleus, plasma, cell wall'],
-    [1, 'What is the Symbol for oxygen?', 'O, C, B, N'],
-    [1, 'What is the Symbol for Calcium', 'Ca, C, Cl, F' ],
-    [1, 'What is the heaviest element?', 'Lawrencium, Mercury, Tungsten, Titanium'],
-    [1, 'Which element is an alkali metal?', 'Sodium, Copper, Uranium, Gold'],
-    [1, 'Which element is a Noble gas?', 'Neon, Oxygen, Sodium, Silver'],
-
-    ],
-
- }
 
 b. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.
 
 
-    <style>
-        body {
-            text-align: center;
-            font-size: x-large;
-        }
-        .col-12 {
-            max-width: 70%;
-        }
-
-    </style>
-    <h1>Physics Class Experience</h1>
-    <div class="row justify-content-center">
-        <div class="w-100"></div>
-        <div class="col-12">
-            In Physics, you complete a lot of worksheets that are given by the teacher. The teacher usually goes over the answer to the worksheets the next day in class.
-            The students learn a lot about certain formulas that allow them to calculate the speed, velocity, and acceleration of objects. There a multiple units where
-            students learn new topics using different formulas.
-        </div>
-        <br>
-        <br>
-        <br>
-        <br>
-        <div class="w-100"></div>
-        <h2></h2>
-        <div class="w-100"></div>
-        <div class="col-12">
-
-            <br>
-            <br>
-            <br>
-            <table class="row justify-content-center">
-                <tr>
-                    <th style="height:30px;width:400px;text-align:center;"> Formulas </th>
-                    <th style="height:30px;width:400px;text-align:center;"> Math </th>
-                </tr>
-                <tr>
-                    <td>
-                        In Physics you are given a bunch of formulas, you need to be able to recognize which formula is appropriate for the given problem.
-                        You need to be able to make the proper calculations for all the formulas, since the answers could be related to each other.
-                    </td>
-                    <td>
-                        You need to be able to make simple math calculations such as multiplication, addition, subtraction and division.
-                        Knowing these will make the class very easy to follow and understand.
-                    </td>
-                </tr>
-            </table>
-
-        </div>
-        <div class="w-100"></div>
-        <br>
-        <img src="/static/assets/kevinImages/physicsL.jpg">
-    </div>
-
 c. Identify the name of the list being used in this response
 
-The name of the list/dictionary is "miniQuizzesData"
+The name of the list/dictionary is "Snake"
 
 d. Describe what the data contained in the list represent in your program
 > * The list is still in progress however, for now an idea that we are leading towards is making it so that the snake can turn into different colors and different speeds can be implemented. 
