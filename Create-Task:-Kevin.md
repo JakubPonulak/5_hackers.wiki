@@ -1,6 +1,7 @@
 1. Provide a written response that does all three of the following:
 
 a. Describes the overall purpose of the program
+> * * This is a snake game that was implemented in order to add a form of a brain break and make it more fun for those who are trying to learn. It would be a short break for individuals to contrast the academic aspects of our website.
 
 b. Describes what functionality of the program is demonstrated in the video
 
@@ -94,8 +95,10 @@ c. Identify the name of the list being used in this response
 The name of the list/dictionary is "miniQuizzesData"
 
 d. Describe what the data contained in the list represent in your program
+> * The list is still in progress however, for now an idea that we are leading towards is making it so that the snake can turn into different colors and different speeds can be implemented. 
 
 e. Explain how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently if you did not use the list.
+>  * In our eyes the list adds more of creative aspect to the game and can be more personalized to the user. This could be written differently if we didn't use a list and instead used an option to use between 2 colors. 
 
 
 3. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure.
