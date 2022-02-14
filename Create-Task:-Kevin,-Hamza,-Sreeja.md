@@ -13,7 +13,7 @@ NOT DONE
 
 2. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 
-a. This code 
+a. This code represents the object that holds the questions to the quizzes. It is in the form of a dictionary that holds question data as a list.
 
 let miniQuizzesData = {
    
