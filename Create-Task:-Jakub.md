@@ -88,7 +88,6 @@ JS sections on lines 133-196
             let input = document.getElementById(SearchID);
             let filter = input.value.toUpperCase(); // the user's input is changed to uppercase so that the search is not case-sensitive
             document.getElementById(ResultID).innerHTML = '| ' 
-            if (DebugMode === false) {
                 for (x = 0; x < list.length; x++) { // this section goes through the items in my array and checks if the user's input is the same as any object name
                     if (list[x].name.toUpperCase().includes(filter)) { //using include function allows users to only input part of the page name instead of the whole thing
                         let link = list[x].path;
@@ -106,20 +105,8 @@ JS sections on lines 133-196
                         document.getElementById(ResultID).style.color = nullcolor
                     }
                 }
-            }
-            else {
-                for (i = 0; i < list.length; i++) {
-                    let link = list[i].path
-                    let title = list[i].name
-                    let output = `<a href='${link}'>${title}</a>` + ' | ' //this allows multiple links to be included in the result
-                    document.getElementById(ResultID).innerHTML += output
-                    document.getElementById(ResultID).style.color = textcolor
-                }
-                document.getElementById(ResultID).innerHTML += '<br>' + `<p id='NoRText'>${NoRText}</p>`
-                document.getElementById('NoRText').style.color = nullcolor
-                }
-        }
-
+           
+           
    ```
    b. The second program code segment must show where your student-developed procedure is being called in your program.
 
