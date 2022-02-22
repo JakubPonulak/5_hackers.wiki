@@ -1,20 +1,9 @@
 Welcome to our wiki!
 
+This space is intended for any textual information, such as
+
 The purpose of our wesbite is to help students stay organized, both virtually and in real life. Our website offers embeds to important sites such as Google Drive, Canvas, or Synergy. We also offer To-Do Lists or Reminders to help students stay on task throughout the day.
 
 Our website on project is built off of "flask_portfolio_hackers", the repository that Jakub and Tristan used in Trimester 1. However, besides basic layouts, are website and project is different, as it offers a completely new and unrelated theme. Our work on this project started at the beginning of Trimester 2.
-
-Progress report (Week 3):
-
-- Backgrounds for About Me pages have been revamped and customized. Each About Me page has a unique background representing some part of the developer.
-
-- Scrum Board has been reorganized and sorted for clarity. Issues have been created for the week after break. The design plan is being fully completed soon.
-
-- Bootstrap layouts for the design manager were explored and completed.
-
-- Deployment manager fully accomplished and streamlined deploying the website. The website is running and is fully up-to-date as of the data, 16/12/21.
-
-- Highlighted commits, issues, and pull requests from each member of our team.
-
 
 
