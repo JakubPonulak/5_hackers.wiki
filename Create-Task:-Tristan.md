@@ -19,7 +19,7 @@ The JS actually runs the quizzes. It is at the bottom of each subject page. ( So
 
    b. Describes what functionality of the program is demonstrated in the video
 
-   **NOT DONE YET.**
+   Allows you to hone your skills in a particular subject.
 
    c. Describes the input and output of the program demonstrated in the video
 
@@ -207,22 +207,22 @@ requestAnimationFrame( animate )
 
    c. Describe in general what the identified procedure does and how it contributes to the overall functionality of the program
 
-   NOT DONE
+   This procedure runs the functions and code that are required to recreate the quiz display.
 
    d. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
 
-   NOT DONE
+   It shows how the mini quizzes loads and how the mouse hovering and what not work.
 
 4. Provide a written response that does all three of the following:
 
    a. Describes two calls to the procedure identified in written response 3. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
 
-   NOT DONE
+   The different arguments can be altered are through how many questions are in the mininquzizes and how many correct answers there are.
 
    b. Describes what condition(s) is being tested by each call to the procedure
 
-NOT DONE
+Each call the conditions of whether you are hovering on an answer and if you click. If true it will then check if its the correct answer.
 
    c. Identifies the result of each call
 
-   NOT DONE
+   If it is the correct answer then it will select it and give you a point for completing it, if not it won't give you one.
