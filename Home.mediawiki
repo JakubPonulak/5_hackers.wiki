@@ -6,4 +6,6 @@ The purpose of our wesbite is to help students stay organized, both virtually an
 
 Our website on project is built off of "flask_portfolio_hackers", the repository that Jakub and Tristan used in Trimester 1. However, besides basic layouts, are website and project is different, as it offers a completely new and unrelated theme. Our work on this project started at the beginning of Trimester 2.
 
+How to use technology in education: Teachers can use technology to create easier grading systems (such as cameras and software that can scan students' work and automatically grade it). Students can use technology to study better (programs that give students unique studying tasks, schedules, etc.) Technology can also allow students with disabilities or language barriers to better understand concepts and lessons taught by their teachers (translators, voice-to-text, etc.)
+
 
